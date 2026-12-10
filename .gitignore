@@ -1,0 +1,4 @@
+__pycache__/
+mcu/build/
+mcu/third_party/
+tables/
