@@ -1,0 +1,56 @@
+{
+ "fp_alert_rate": 0.032838348156473456,
+ "cap": 4,
+ "rows": [
+  {
+   "release": "v1 per-event",
+   "slot_h": 1,
+   "s": null,
+   "padded": false,
+   "dropped_frac": 0.0,
+   "uplink_entries_per_day": null,
+   "hourly occupancy": 0.9580682217452883,
+   "away day": 1.0
+  },
+  {
+   "release": "slot 1 h, DP",
+   "slot_h": 1,
+   "s": 2.0,
+   "padded": false,
+   "dropped_frac": 0.0,
+   "uplink_entries_per_day": null,
+   "hourly occupancy": 0.6646331896789546,
+   "away day": 0.9297838459286342
+  },
+  {
+   "release": "slot 6 h, DP",
+   "slot_h": 6,
+   "s": 2.0,
+   "padded": false,
+   "dropped_frac": 0.0,
+   "uplink_entries_per_day": null,
+   "hourly occupancy": 0.9357139945829012,
+   "away day": 0.9995378927911276
+  },
+  {
+   "release": "slot 24 h, DP",
+   "slot_h": 24,
+   "s": 2.0,
+   "padded": false,
+   "dropped_frac": 0.0,
+   "uplink_entries_per_day": null,
+   "hourly occupancy": 0.62525837122778,
+   "away day": 0.8738738738738738
+  },
+  {
+   "release": "slot 1 h, DP, padded",
+   "slot_h": 1,
+   "s": 2.0,
+   "padded": true,
+   "dropped_frac": 0.0001227476263799886,
+   "uplink_entries_per_day": 96.0,
+   "hourly occupancy": 0.5,
+   "away day": 0.5
+  }
+ ]
+}
