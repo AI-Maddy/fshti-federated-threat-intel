@@ -1,0 +1,13 @@
+{
+ "note": "On-board run of mcu/board/fshti_board.c (one run, one board). Board/vendor/chip names deliberately omitted. Interrupts were enabled, so cycle counts include interference and are not WCET.",
+ "core": "Cortex-M7 with FPU",
+ "date": "2026-12-10",
+ "code_location": "flash, I- and D-cache enabled",
+ "compiler": "GCC 10.2.0",
+ "opt": "-O2",
+ "irq_enabled": 1,
+ "result": {"arch": "armv7e-m", "fpu": 1, "cpu_hz": 160000000, "n": 256, "agree": 256, "alerts": 92,
+            "infer_cyc": 24755, "match_cyc": 14956, "verify_cyc": 2183808, "verify_wrapped": 0,
+            "verify_ok": 1, "tamper_rejected": 1, "stack_used": 2284, "stack_free": 14100},
+ "energy": null
+}

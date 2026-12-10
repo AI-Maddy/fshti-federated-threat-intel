@@ -1,0 +1,187 @@
+{
+ "mia": [
+  {
+   "dp_sigma": null,
+   "local_epochs": 1,
+   "auc": 0.495697568519274,
+   "auc_sd": 0.011194776354745382
+  },
+  {
+   "dp_sigma": null,
+   "local_epochs": 5,
+   "auc": 0.49565383591613305,
+   "auc_sd": 0.010831810464016125
+  },
+  {
+   "dp_sigma": 0.6,
+   "local_epochs": 1,
+   "auc": 0.5002632572302055,
+   "auc_sd": 0.010855447756860107
+  },
+  {
+   "dp_sigma": 0.6,
+   "local_epochs": 5,
+   "auc": 0.4994263089385165,
+   "auc_sd": 0.012809306491366863
+  },
+  {
+   "dp_sigma": 1.0,
+   "local_epochs": 1,
+   "auc": 0.4989088297693421,
+   "auc_sd": 0.010833238552039146
+  },
+  {
+   "dp_sigma": 1.0,
+   "local_epochs": 5,
+   "auc": 0.4984625859937207,
+   "auc_sd": 0.011693652238537182
+  },
+  {
+   "dp_sigma": 2.0,
+   "local_epochs": 1,
+   "auc": 0.49950162542365933,
+   "auc_sd": 0.010082420700863303
+  },
+  {
+   "dp_sigma": 2.0,
+   "local_epochs": 5,
+   "auc": 0.49831651217515077,
+   "auc_sd": 0.011165013733633024
+  }
+ ],
+ "property": [
+  {
+   "defence": "none",
+   "sigma": 0,
+   "auc": 0.7360146604938271,
+   "auc_per_device": {
+    "Danmini_Doorbell": 0.8072916666666666,
+    "Ecobee_Thermostat": 0.6032986111111112,
+    "Ennio_Doorbell": 0.8151041666666666,
+    "Philips_B120N10_Baby_Monitor": 0.7534722222222222,
+    "Provision_PT_737E_Security_Camera": 0.6770833333333334,
+    "Provision_PT_838_Security_Camera": 0.6727430555555556,
+    "Samsung_SNH_1011_N_Webcam": 0.6449652777777778,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.9991319444444444,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.6510416666666666
+   }
+  },
+  {
+   "defence": "dpsgd",
+   "sigma": 1.0,
+   "auc": 0.5794753086419753,
+   "auc_per_device": {
+    "Danmini_Doorbell": 0.6684027777777777,
+    "Ecobee_Thermostat": 0.5946180555555556,
+    "Ennio_Doorbell": 0.5737847222222223,
+    "Philips_B120N10_Baby_Monitor": 0.5633680555555556,
+    "Provision_PT_737E_Security_Camera": 0.4748263888888889,
+    "Provision_PT_838_Security_Camera": 0.5277777777777777,
+    "Samsung_SNH_1011_N_Webcam": 0.5381944444444444,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.6223958333333333,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.6519097222222223
+   }
+  },
+  {
+   "defence": "dpsgd",
+   "sigma": 2.0,
+   "auc": 0.5753279320987654,
+   "auc_per_device": {
+    "Danmini_Doorbell": 0.6753472222222222,
+    "Ecobee_Thermostat": 0.5694444444444444,
+    "Ennio_Doorbell": 0.5842013888888888,
+    "Philips_B120N10_Baby_Monitor": 0.5789930555555555,
+    "Provision_PT_737E_Security_Camera": 0.4774305555555555,
+    "Provision_PT_838_Security_Camera": 0.5147569444444444,
+    "Samsung_SNH_1011_N_Webcam": 0.5538194444444445,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.5902777777777778,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.6336805555555556
+   }
+  },
+  {
+   "defence": "hh_noise",
+   "sigma": 0.01,
+   "auc": 0.7376543209876544,
+   "auc_per_device": {
+    "Danmini_Doorbell": 0.8324652777777777,
+    "Ecobee_Thermostat": 0.6006944444444444,
+    "Ennio_Doorbell": 0.8211805555555557,
+    "Philips_B120N10_Baby_Monitor": 0.7369791666666666,
+    "Provision_PT_737E_Security_Camera": 0.6788194444444443,
+    "Provision_PT_838_Security_Camera": 0.6762152777777778,
+    "Samsung_SNH_1011_N_Webcam": 0.6536458333333334,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.9991319444444444,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.6397569444444444
+   }
+  },
+  {
+   "defence": "hh_noise",
+   "sigma": 0.05,
+   "auc": 0.6292438271604939,
+   "auc_per_device": {
+    "Danmini_Doorbell": 0.6883680555555556,
+    "Ecobee_Thermostat": 0.5173611111111112,
+    "Ennio_Doorbell": 0.6371527777777778,
+    "Philips_B120N10_Baby_Monitor": 0.45312500000000006,
+    "Provision_PT_737E_Security_Camera": 0.6085069444444445,
+    "Provision_PT_838_Security_Camera": 0.6241319444444444,
+    "Samsung_SNH_1011_N_Webcam": 0.626736111111111,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.993923611111111,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.5138888888888888
+   }
+  },
+  {
+   "defence": "hh_noise",
+   "sigma": 0.2,
+   "auc": 0.5206404320987654,
+   "auc_per_device": {
+    "Danmini_Doorbell": 0.5972222222222222,
+    "Ecobee_Thermostat": 0.4652777777777778,
+    "Ennio_Doorbell": 0.5052083333333334,
+    "Philips_B120N10_Baby_Monitor": 0.3784722222222222,
+    "Provision_PT_737E_Security_Camera": 0.5321180555555556,
+    "Provision_PT_838_Security_Camera": 0.5555555555555556,
+    "Samsung_SNH_1011_N_Webcam": 0.5850694444444444,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.5520833333333334,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.5147569444444444
+   }
+  }
+ ],
+ "signature": [
+  {
+   "s": 0.0,
+   "n_test": 1253,
+   "device_acc": 0.7118914604948124,
+   "devclass_acc": 0.8004788507581804,
+   "majority": 0.18355945730247406
+  },
+  {
+   "s": 0.5,
+   "n_test": 1230,
+   "device_acc": 0.573170731707317,
+   "devclass_acc": 0.6934959349593496,
+   "majority": 0.18699186991869918
+  },
+  {
+   "s": 1.0,
+   "n_test": 1230,
+   "device_acc": 0.47479674796747967,
+   "devclass_acc": 0.640650406504065,
+   "majority": 0.18699186991869918
+  },
+  {
+   "s": 2.0,
+   "n_test": 1249,
+   "device_acc": 0.37710168134507605,
+   "devclass_acc": 0.567654123298639,
+   "majority": 0.18094475580464373
+  },
+  {
+   "s": 4.0,
+   "n_test": 1284,
+   "device_acc": 0.278816199376947,
+   "devclass_acc": 0.48909657320872274,
+   "majority": 0.17601246105919002
+  }
+ ]
+}
